@@ -1,0 +1,16 @@
+CCS Grid Layout.
+-Es un sistema bidimensional, columnas y filas.
+-Grit Constainer, es el contenedor de la cuadricula.
+	*Se aplica la propiedad display: grid (o display: inline-grid), este ultimo funciona como un campo a la par del container.
+-Grid item, es cada uno de los hijos dentro del grid, se acomodan segun lo requiera el padre.
+-Git cell es la unidad mas pequeña dentro del CDD Grid
+-Grid line: son las lineas invisibles que dividen la cuadricula en filas y columnas, delimitan areas, funcionan como puntos de referencia, se cuantan las lineas y las celdas.
+-Grid Track, es el espacio entre dos lineas adyacentes, es cada una de loas filas o columnas.
+-Grid Area es el espacio que se esta abarcando dentro del Grip., simpre cuadrada o rectamgulas.
+-El padre tiene diferentes propiedades.
+	*.CONTAINER {
+		display:grid
+	}
+-Existen las areas
+	*Grif-template-areas // propiedades que permiten nombrar áreas del grid para organizar los elemnetos de forma más clasra y visual.
+	Esto crea 2  columnas y n3 filas

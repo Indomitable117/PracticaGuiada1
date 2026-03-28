@@ -1,0 +1,69 @@
+.gripcontainer {
+  display: grid;  
+
+  grid-template-columns: auto auto;
+  grid-template-rows: auto;
+  grid-template-areas: "header header header header"
+  "main mian.sidbar"
+  "footer footer footer footer";
+/* grid-template-rows: 100px 100px 100px; -- permite crear las filas al tamaño deseado
+
+grid-template-columns: repeat(9, minmax(20px,5fr))   ;  hace columnas con los elementos a cada elemento le asigna una columna, esto ya que usa auto.
+
+grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); -- este hace que las columnas se reorganicen, para que no queden especios libres
+
+grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); --este sirve para que las columnas se extiendan hasta cubrir todo el espacio en blanco
+
+gap: 10px*/
+}
+
+.item1{
+  background-color: red;
+}
+.item2{
+  background-color: blue;
+}
+.item3{
+  background-color: yellow;
+}
+.item4{
+  background-color: green;
+}
+.item5{
+  background-color: rgb(236, 115, 136);
+}
+.item6{
+  background-color: gray;
+}
+.item7{
+  background-color: purple;
+}
+.item8{
+  background-color: orange;
+}
+.item9{
+  background-color: olive;
+}
+.item10{
+  background-color: rgb(3, 94, 124);
+}
+.header{
+    grid-area: header;
+     background-color: rgb(3, 94, 124);
+}
+.sidebar{
+    grid-area: sidebar;
+     background-color: rgb(96, 124, 3);
+    
+}
+.main{
+    grid-area: main;
+     background-color: rgb(224, 42, 108);
+}
+
+.footer{
+    grid-area: footer;
+     background-color: rgb(3, 94, 124);
+}
+
+
